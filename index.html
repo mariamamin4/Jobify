@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg" href="public/jobify.svg" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Company Profile - Jobify</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <script>
+      tailwind = {
+        theme: {
+          extend: {
+            colors: {
+              brand: '#635BFF',
+              'brand-dark': '#25324B',
+              accent: '#F7B500',
+              body: '#FFFFFF',
+              'gray-50': '#F9FAFB'
+            },
+            fontFamily: {
+              sans: ['Inter', 'ui-sans-serif', 'system-ui']
+            },
+            fontWeight: {
+              semibold: 600
+            },
+            fontSize: {
+              'xs': '0.75rem',
+              'sm': '0.875rem'
+            }
+          }
+        }
+      }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="antialiased bg-white text-body">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

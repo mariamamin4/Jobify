@@ -1,0 +1,12 @@
+
+@layer base {}
+@layer components {}
+@layer utilities {}
+
+html, body, #root { height: 100%; }
+body {
+  background: #F8FAFC; 
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
